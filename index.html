@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>AI Resume Analyzer</h2>
+
+       <label>Job Description:</label>
+<textarea id="jobDesc" rows="6"></textarea>
+
+<label>Upload Your Resume (.txt file):</label>
+<input type="file" id="resumeFile" accept=".txt">
+
+<button onclick="analyzeResume()">Analyze Resume</button>
+
+<div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
